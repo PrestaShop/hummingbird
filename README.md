@@ -14,8 +14,8 @@ supported by each branch.
 | Hummingbird | PrestaShop | Status |
 | ----------- | ---------- | ------ |
 | `develop`   | `~10.0.0`  | Next major |
-| `2.x`       | `~9.2.0`   | Maintained |
-| `2.1.x`     | `~9.2.0`   | Released |
+| `2.x`       | `~9.2.0`   | Next minor (2.2) |
+| `2.1.x`     | `~9.2.0`   | Maintained (patch releases) |
 | `2.0.0`     | `~9.1.0`   | Released |
 
 > [!NOTE]

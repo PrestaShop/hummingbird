@@ -18,7 +18,7 @@
               {if isset($form_id)}form="{$form_id}"{/if}
               {if $address.id == $selected}checked{/if}
               aria-label="{l s='Select address: %addressAlias%' sprintf=['%addressAlias%' => $address.alias|lower] d='Shop.Theme.Actions'}"
-              aria-describedby="address-{$address.id}"
+              aria-describedby="{$type}-address-{$address.id}"
             >
           </span>
 
@@ -27,7 +27,7 @@
           </span>
         </div>
 
-        <address class="{$componentName}__content" id="address-{$address.id}">
+        <address class="{$componentName}__content" id="{$type}-address-{$address.id}">
           <span class="visually-hidden">{l s='Address details:' d='Shop.Theme.Actions'}</span>
           {$address.formatted nofilter}
         </address>

@@ -138,6 +138,7 @@ Do these once per profile on any page, then spot-check elsewhere.
 
 - [ ] Breadcrumb: correct trail, current page not a link
 - [ ] Notifications, and toasts, which come from errors and from the quantity input rather than from add to cart
+- [ ] Admin notifications appear above the header without gaps. Check that each bar has the color and icon for its type and that links in messages work.
 - [ ] Pagination: first, last, middle page, and the SEO `rel` links
 - [ ] Page title section, section titles
 - [ ] Quantity input (`useQuantityInput`): min, max, step, manual typing

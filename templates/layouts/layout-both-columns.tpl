@@ -25,8 +25,8 @@
       {hook h='displayAfterBodyOpeningTag'}
     {/block}
 
-    {block name='product_activation'}
-      {include file='catalog/_partials/product-activation.tpl'}
+    {block name='admin_notifications'}
+      {include file='_partials/admin-notifications.tpl'}
     {/block}
 
     <header id="header" class="header js-sticky-header" data-ps-ref="header">

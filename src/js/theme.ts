@@ -33,6 +33,7 @@ import initCategoryTree from '@js/modules/ps_categorytree';
 import initScrollPaddingTop from '@helpers/scrollPadding';
 import initProductAccessibility from '@js/accessibility/product';
 import initCartAccessibility from '@js/accessibility/cart';
+import initModalAccessibility from '@js/accessibility/modal';
 import initProductComments from '@js/modules/productcomments';
 import parseData from '@helpers/parseData';
 
@@ -67,6 +68,7 @@ document.addEventListener('DOMContentLoaded', () => {
   // Accessibility
   initProductAccessibility();
   initCartAccessibility();
+  initModalAccessibility();
 
   prestashop.on(events.responsiveUpdate, () => {
     initSearchbar();

@@ -43,7 +43,7 @@
     }
     {elseif $shop.name},
     "brand": {
-      "@type": "Organization",
+      "@type": "Brand",
       "name": {$shop.name|json_encode nofilter}
     }
     {/if}

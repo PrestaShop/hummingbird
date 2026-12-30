@@ -96,10 +96,8 @@ export const initSliders = () => {
         filterHandler(values, instance);
       });
 
-      initiatedSlider.on('update', (values) => {
-        const formattedValues: string[] = values.map((value) => (
-          unitPosition === 'suffix' ? `${value}${unitSymbol}` : `${unitSymbol}${value}`),
-        );
+      initiatedSlider.on('update', (values, handle, unencoded) => {
+        const formattedValues: string[] = unencoded.map((value) => tooltipsFormat.to(value));
 
         const parentFacet = initiatedSlider.target.closest(Theme.selectors.facetedsearch.filterSlider) as HTMLElement;
         const showValues = parentFacet.querySelector(Theme.selectors.facetedsearch.rangeValues) as HTMLElement;
@@ -130,12 +128,10 @@ export const initSliders = () => {
         filterHandler(values, instance);
       });
 
-      container.noUiSlider.on('update', (values) => {
-        const formattedValues: string[] = values.map((value) => (
-          unitPosition === 'suffix' ? `${value}${unitSymbol}` : `${unitSymbol}${value}`),
-        );
+      container.noUiSlider.on('update', (values, handle, unencoded) => {
+        const formattedValues: string[] = unencoded.map((value) => tooltipsFormat.to(value));
 
-        const parentFacet = initiatedSlider.target.closest(Theme.selectors.facetedsearch.filterSlider) as HTMLElement;
+        const parentFacet = container.closest(Theme.selectors.facetedsearch.filterSlider) as HTMLElement;
         const showValues = parentFacet.querySelector(Theme.selectors.facetedsearch.rangeValues) as HTMLElement;
         showValues.innerHTML = formattedValues.join(' - ');
       });
